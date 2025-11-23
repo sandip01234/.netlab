@@ -1,0 +1,14 @@
+E:\Net Centric Computing\Lab 3 LINQ\markslinq\markslinq\bin\Debug\net8.0\markslinq.exe
+E:\Net Centric Computing\Lab 3 LINQ\markslinq\markslinq\bin\Debug\net8.0\markslinq.deps.json
+E:\Net Centric Computing\Lab 3 LINQ\markslinq\markslinq\bin\Debug\net8.0\markslinq.runtimeconfig.json
+E:\Net Centric Computing\Lab 3 LINQ\markslinq\markslinq\bin\Debug\net8.0\markslinq.dll
+E:\Net Centric Computing\Lab 3 LINQ\markslinq\markslinq\bin\Debug\net8.0\markslinq.pdb
+E:\Net Centric Computing\Lab 3 LINQ\markslinq\markslinq\obj\Debug\net8.0\markslinq.GeneratedMSBuildEditorConfig.editorconfig
+E:\Net Centric Computing\Lab 3 LINQ\markslinq\markslinq\obj\Debug\net8.0\markslinq.AssemblyInfoInputs.cache
+E:\Net Centric Computing\Lab 3 LINQ\markslinq\markslinq\obj\Debug\net8.0\markslinq.AssemblyInfo.cs
+E:\Net Centric Computing\Lab 3 LINQ\markslinq\markslinq\obj\Debug\net8.0\markslinq.csproj.CoreCompileInputs.cache
+E:\Net Centric Computing\Lab 3 LINQ\markslinq\markslinq\obj\Debug\net8.0\markslinq.dll
+E:\Net Centric Computing\Lab 3 LINQ\markslinq\markslinq\obj\Debug\net8.0\refint\markslinq.dll
+E:\Net Centric Computing\Lab 3 LINQ\markslinq\markslinq\obj\Debug\net8.0\markslinq.pdb
+E:\Net Centric Computing\Lab 3 LINQ\markslinq\markslinq\obj\Debug\net8.0\markslinq.genruntimeconfig.cache
+E:\Net Centric Computing\Lab 3 LINQ\markslinq\markslinq\obj\Debug\net8.0\ref\markslinq.dll

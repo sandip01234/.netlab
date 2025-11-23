@@ -1,0 +1,88 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "E:\\Net Centric Computing\\Lab 4 DB\\connecteddisconnected\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{FBB4B900-1D6C-46FB-8933-E2F218D8270E}|connecteddisconnected.csproj|e:\\net centric computing\\lab 4 db\\connecteddisconnected\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FBB4B900-1D6C-46FB-8933-E2F218D8270E}|connecteddisconnected.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FBB4B900-1D6C-46FB-8933-E2F218D8270E}|connecteddisconnected.csproj|e:\\net centric computing\\lab 4 db\\connecteddisconnected\\disconnected.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FBB4B900-1D6C-46FB-8933-E2F218D8270E}|connecteddisconnected.csproj|solutionrelative:disconnected.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FBB4B900-1D6C-46FB-8933-E2F218D8270E}|connecteddisconnected.csproj|e:\\net centric computing\\lab 4 db\\connecteddisconnected\\connected.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FBB4B900-1D6C-46FB-8933-E2F218D8270E}|connecteddisconnected.csproj|solutionrelative:connected.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FBB4B900-1D6C-46FB-8933-E2F218D8270E}|connecteddisconnected.csproj|e:\\net centric computing\\lab 4 db\\connecteddisconnected\\connecteddisconnected.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{FBB4B900-1D6C-46FB-8933-E2F218D8270E}|connecteddisconnected.csproj|solutionrelative:connecteddisconnected.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 3,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "connecteddisconnected.csproj",
+              "DocumentMoniker": "E:\\Net Centric Computing\\Lab 4 DB\\connecteddisconnected\\connecteddisconnected.csproj",
+              "RelativeDocumentMoniker": "connecteddisconnected.csproj",
+              "ToolTip": "E:\\Net Centric Computing\\Lab 4 DB\\connecteddisconnected\\connecteddisconnected.csproj",
+              "RelativeToolTip": "connecteddisconnected.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-11-23T05:25:58.632Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Disconnected.cs",
+              "DocumentMoniker": "E:\\Net Centric Computing\\Lab 4 DB\\connecteddisconnected\\Disconnected.cs",
+              "RelativeDocumentMoniker": "Disconnected.cs",
+              "ToolTip": "E:\\Net Centric Computing\\Lab 4 DB\\connecteddisconnected\\Disconnected.cs",
+              "RelativeToolTip": "Disconnected.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAgwAgAAAAgAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-23T05:26:10.685Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Connected.cs",
+              "DocumentMoniker": "E:\\Net Centric Computing\\Lab 4 DB\\connecteddisconnected\\Connected.cs",
+              "RelativeDocumentMoniker": "Connected.cs",
+              "ToolTip": "E:\\Net Centric Computing\\Lab 4 DB\\connecteddisconnected\\Connected.cs",
+              "RelativeToolTip": "Connected.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAAsAAABaAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-23T05:25:35.762Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "E:\\Net Centric Computing\\Lab 4 DB\\connecteddisconnected\\Program.cs",
+              "RelativeDocumentMoniker": "Program.cs",
+              "ToolTip": "E:\\Net Centric Computing\\Lab 4 DB\\connecteddisconnected\\Program.cs",
+              "RelativeToolTip": "Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-23T05:25:12.657Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

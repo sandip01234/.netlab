@@ -1,0 +1,66 @@
+E:\Net Centric Computing\Lab 5\StudentApp\bin\Debug\net8.0\appsettings.Development.json
+E:\Net Centric Computing\Lab 5\StudentApp\bin\Debug\net8.0\appsettings.json
+E:\Net Centric Computing\Lab 5\StudentApp\bin\Debug\net8.0\StudentApp.staticwebassets.runtime.json
+E:\Net Centric Computing\Lab 5\StudentApp\bin\Debug\net8.0\StudentApp.staticwebassets.endpoints.json
+E:\Net Centric Computing\Lab 5\StudentApp\bin\Debug\net8.0\StudentApp.exe
+E:\Net Centric Computing\Lab 5\StudentApp\bin\Debug\net8.0\StudentApp.deps.json
+E:\Net Centric Computing\Lab 5\StudentApp\bin\Debug\net8.0\StudentApp.runtimeconfig.json
+E:\Net Centric Computing\Lab 5\StudentApp\bin\Debug\net8.0\StudentApp.dll
+E:\Net Centric Computing\Lab 5\StudentApp\bin\Debug\net8.0\StudentApp.pdb
+E:\Net Centric Computing\Lab 5\StudentApp\obj\Debug\net8.0\rpswa.dswa.cache.json
+E:\Net Centric Computing\Lab 5\StudentApp\obj\Debug\net8.0\StudentApp.GeneratedMSBuildEditorConfig.editorconfig
+E:\Net Centric Computing\Lab 5\StudentApp\obj\Debug\net8.0\StudentApp.AssemblyInfoInputs.cache
+E:\Net Centric Computing\Lab 5\StudentApp\obj\Debug\net8.0\StudentApp.AssemblyInfo.cs
+E:\Net Centric Computing\Lab 5\StudentApp\obj\Debug\net8.0\StudentApp.csproj.CoreCompileInputs.cache
+E:\Net Centric Computing\Lab 5\StudentApp\obj\Debug\net8.0\StudentApp.MvcApplicationPartsAssemblyInfo.cache
+E:\Net Centric Computing\Lab 5\StudentApp\obj\Debug\net8.0\StudentApp.RazorAssemblyInfo.cache
+E:\Net Centric Computing\Lab 5\StudentApp\obj\Debug\net8.0\StudentApp.RazorAssemblyInfo.cs
+E:\Net Centric Computing\Lab 5\StudentApp\obj\Debug\net8.0\rjimswa.dswa.cache.json
+E:\Net Centric Computing\Lab 5\StudentApp\obj\Debug\net8.0\rjsmrazor.dswa.cache.json
+E:\Net Centric Computing\Lab 5\StudentApp\obj\Debug\net8.0\rjsmcshtml.dswa.cache.json
+E:\Net Centric Computing\Lab 5\StudentApp\obj\Debug\net8.0\scopedcss\Views\Shared\_Layout.cshtml.rz.scp.css
+E:\Net Centric Computing\Lab 5\StudentApp\obj\Debug\net8.0\scopedcss\bundle\StudentApp.styles.css
+E:\Net Centric Computing\Lab 5\StudentApp\obj\Debug\net8.0\scopedcss\projectbundle\StudentApp.bundle.scp.css
+E:\Net Centric Computing\Lab 5\StudentApp\obj\Debug\net8.0\staticwebassets.build.json
+E:\Net Centric Computing\Lab 5\StudentApp\obj\Debug\net8.0\staticwebassets.build.json.cache
+E:\Net Centric Computing\Lab 5\StudentApp\obj\Debug\net8.0\staticwebassets.development.json
+E:\Net Centric Computing\Lab 5\StudentApp\obj\Debug\net8.0\staticwebassets.build.endpoints.json
+E:\Net Centric Computing\Lab 5\StudentApp\obj\Debug\net8.0\staticwebassets.upToDateCheck.txt
+E:\Net Centric Computing\Lab 5\StudentApp\obj\Debug\net8.0\StudentApp.dll
+E:\Net Centric Computing\Lab 5\StudentApp\obj\Debug\net8.0\refint\StudentApp.dll
+E:\Net Centric Computing\Lab 5\StudentApp\obj\Debug\net8.0\StudentApp.pdb
+E:\Net Centric Computing\Lab 5\StudentApp\obj\Debug\net8.0\StudentApp.genruntimeconfig.cache
+E:\Net Centric Computing\Lab 5\StudentApp\obj\Debug\net8.0\ref\StudentApp.dll
+C:\Users\HP VICTUS\Downloads\Net Centric Computing\Net Centric Computing\Lab 5\StudentApp\bin\Debug\net8.0\appsettings.Development.json
+C:\Users\HP VICTUS\Downloads\Net Centric Computing\Net Centric Computing\Lab 5\StudentApp\bin\Debug\net8.0\appsettings.json
+C:\Users\HP VICTUS\Downloads\Net Centric Computing\Net Centric Computing\Lab 5\StudentApp\bin\Debug\net8.0\StudentApp.staticwebassets.runtime.json
+C:\Users\HP VICTUS\Downloads\Net Centric Computing\Net Centric Computing\Lab 5\StudentApp\bin\Debug\net8.0\StudentApp.staticwebassets.endpoints.json
+C:\Users\HP VICTUS\Downloads\Net Centric Computing\Net Centric Computing\Lab 5\StudentApp\bin\Debug\net8.0\StudentApp.exe
+C:\Users\HP VICTUS\Downloads\Net Centric Computing\Net Centric Computing\Lab 5\StudentApp\bin\Debug\net8.0\StudentApp.deps.json
+C:\Users\HP VICTUS\Downloads\Net Centric Computing\Net Centric Computing\Lab 5\StudentApp\bin\Debug\net8.0\StudentApp.runtimeconfig.json
+C:\Users\HP VICTUS\Downloads\Net Centric Computing\Net Centric Computing\Lab 5\StudentApp\bin\Debug\net8.0\StudentApp.dll
+C:\Users\HP VICTUS\Downloads\Net Centric Computing\Net Centric Computing\Lab 5\StudentApp\bin\Debug\net8.0\StudentApp.pdb
+C:\Users\HP VICTUS\Downloads\Net Centric Computing\Net Centric Computing\Lab 5\StudentApp\obj\Debug\net8.0\rpswa.dswa.cache.json
+C:\Users\HP VICTUS\Downloads\Net Centric Computing\Net Centric Computing\Lab 5\StudentApp\obj\Debug\net8.0\StudentApp.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\HP VICTUS\Downloads\Net Centric Computing\Net Centric Computing\Lab 5\StudentApp\obj\Debug\net8.0\StudentApp.AssemblyInfoInputs.cache
+C:\Users\HP VICTUS\Downloads\Net Centric Computing\Net Centric Computing\Lab 5\StudentApp\obj\Debug\net8.0\StudentApp.AssemblyInfo.cs
+C:\Users\HP VICTUS\Downloads\Net Centric Computing\Net Centric Computing\Lab 5\StudentApp\obj\Debug\net8.0\StudentApp.csproj.CoreCompileInputs.cache
+C:\Users\HP VICTUS\Downloads\Net Centric Computing\Net Centric Computing\Lab 5\StudentApp\obj\Debug\net8.0\StudentApp.MvcApplicationPartsAssemblyInfo.cache
+C:\Users\HP VICTUS\Downloads\Net Centric Computing\Net Centric Computing\Lab 5\StudentApp\obj\Debug\net8.0\StudentApp.RazorAssemblyInfo.cache
+C:\Users\HP VICTUS\Downloads\Net Centric Computing\Net Centric Computing\Lab 5\StudentApp\obj\Debug\net8.0\StudentApp.RazorAssemblyInfo.cs
+C:\Users\HP VICTUS\Downloads\Net Centric Computing\Net Centric Computing\Lab 5\StudentApp\obj\Debug\net8.0\rjimswa.dswa.cache.json
+C:\Users\HP VICTUS\Downloads\Net Centric Computing\Net Centric Computing\Lab 5\StudentApp\obj\Debug\net8.0\rjsmrazor.dswa.cache.json
+C:\Users\HP VICTUS\Downloads\Net Centric Computing\Net Centric Computing\Lab 5\StudentApp\obj\Debug\net8.0\rjsmcshtml.dswa.cache.json
+C:\Users\HP VICTUS\Downloads\Net Centric Computing\Net Centric Computing\Lab 5\StudentApp\obj\Debug\net8.0\scopedcss\Views\Shared\_Layout.cshtml.rz.scp.css
+C:\Users\HP VICTUS\Downloads\Net Centric Computing\Net Centric Computing\Lab 5\StudentApp\obj\Debug\net8.0\scopedcss\bundle\StudentApp.styles.css
+C:\Users\HP VICTUS\Downloads\Net Centric Computing\Net Centric Computing\Lab 5\StudentApp\obj\Debug\net8.0\scopedcss\projectbundle\StudentApp.bundle.scp.css
+C:\Users\HP VICTUS\Downloads\Net Centric Computing\Net Centric Computing\Lab 5\StudentApp\obj\Debug\net8.0\staticwebassets.build.json
+C:\Users\HP VICTUS\Downloads\Net Centric Computing\Net Centric Computing\Lab 5\StudentApp\obj\Debug\net8.0\staticwebassets.build.json.cache
+C:\Users\HP VICTUS\Downloads\Net Centric Computing\Net Centric Computing\Lab 5\StudentApp\obj\Debug\net8.0\staticwebassets.development.json
+C:\Users\HP VICTUS\Downloads\Net Centric Computing\Net Centric Computing\Lab 5\StudentApp\obj\Debug\net8.0\staticwebassets.build.endpoints.json
+C:\Users\HP VICTUS\Downloads\Net Centric Computing\Net Centric Computing\Lab 5\StudentApp\obj\Debug\net8.0\staticwebassets.upToDateCheck.txt
+C:\Users\HP VICTUS\Downloads\Net Centric Computing\Net Centric Computing\Lab 5\StudentApp\obj\Debug\net8.0\StudentApp.dll
+C:\Users\HP VICTUS\Downloads\Net Centric Computing\Net Centric Computing\Lab 5\StudentApp\obj\Debug\net8.0\refint\StudentApp.dll
+C:\Users\HP VICTUS\Downloads\Net Centric Computing\Net Centric Computing\Lab 5\StudentApp\obj\Debug\net8.0\StudentApp.pdb
+C:\Users\HP VICTUS\Downloads\Net Centric Computing\Net Centric Computing\Lab 5\StudentApp\obj\Debug\net8.0\StudentApp.genruntimeconfig.cache
+C:\Users\HP VICTUS\Downloads\Net Centric Computing\Net Centric Computing\Lab 5\StudentApp\obj\Debug\net8.0\ref\StudentApp.dll

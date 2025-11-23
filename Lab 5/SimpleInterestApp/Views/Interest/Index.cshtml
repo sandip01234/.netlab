@@ -1,0 +1,13 @@
+﻿@model SimpleInterestApp.Models.InterestModel
+
+<h2>Simple Interest Calculator</h2>
+
+<form asp-action="Calculate" method="post">
+    <label>Principal: </label>
+    <input asp-for="Principal" /><br />
+    <label>Rate (%): </label>
+    <input asp-for="Rate" /><br />
+    <label>Time (years): </label>
+    <input asp-for="Time" /><br />
+    <button type="submit">Calculate</button>
+</form>

@@ -1,0 +1,25 @@
+﻿@model StudentApp.Models.Student
+
+<h2>Enter Student Information</h2>
+
+<form asp-action="Display" method="post">
+    <label>Name:</label>
+    <input asp-for="Name" />
+    <span asp-validation-for="Name" style="color:red"></span><br />
+
+    <label>Course:</label>
+    <input asp-for="Course" />
+    <span asp-validation-for="Course" style="color:red"></span><br />
+
+    <label>Semester:</label>
+    <input asp-for="Semester" type="number" />
+    <span asp-validation-for="Semester" style="color:red"></span><br />
+
+    <button type="submit">Show Info</button>
+</form>
+
+@section Scripts {
+    @{
+        await Html.RenderPartialAsync("_ValidationScriptsPartial");
+    }
+}

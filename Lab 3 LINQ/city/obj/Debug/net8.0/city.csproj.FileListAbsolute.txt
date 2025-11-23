@@ -1,0 +1,14 @@
+E:\Net Centric Computing\Lab 3 LINQ\city\bin\Debug\net8.0\city.exe
+E:\Net Centric Computing\Lab 3 LINQ\city\bin\Debug\net8.0\city.deps.json
+E:\Net Centric Computing\Lab 3 LINQ\city\bin\Debug\net8.0\city.runtimeconfig.json
+E:\Net Centric Computing\Lab 3 LINQ\city\bin\Debug\net8.0\city.dll
+E:\Net Centric Computing\Lab 3 LINQ\city\bin\Debug\net8.0\city.pdb
+E:\Net Centric Computing\Lab 3 LINQ\city\obj\Debug\net8.0\city.GeneratedMSBuildEditorConfig.editorconfig
+E:\Net Centric Computing\Lab 3 LINQ\city\obj\Debug\net8.0\city.AssemblyInfoInputs.cache
+E:\Net Centric Computing\Lab 3 LINQ\city\obj\Debug\net8.0\city.AssemblyInfo.cs
+E:\Net Centric Computing\Lab 3 LINQ\city\obj\Debug\net8.0\city.csproj.CoreCompileInputs.cache
+E:\Net Centric Computing\Lab 3 LINQ\city\obj\Debug\net8.0\city.dll
+E:\Net Centric Computing\Lab 3 LINQ\city\obj\Debug\net8.0\refint\city.dll
+E:\Net Centric Computing\Lab 3 LINQ\city\obj\Debug\net8.0\city.pdb
+E:\Net Centric Computing\Lab 3 LINQ\city\obj\Debug\net8.0\city.genruntimeconfig.cache
+E:\Net Centric Computing\Lab 3 LINQ\city\obj\Debug\net8.0\ref\city.dll

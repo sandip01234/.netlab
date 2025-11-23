@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36705.20 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "uppercaselinq", "uppercaselinq.csproj", "{FE9D3FAD-1816-4A25-BE1C-7130D5AEEA47}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{FE9D3FAD-1816-4A25-BE1C-7130D5AEEA47}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{FE9D3FAD-1816-4A25-BE1C-7130D5AEEA47}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{FE9D3FAD-1816-4A25-BE1C-7130D5AEEA47}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{FE9D3FAD-1816-4A25-BE1C-7130D5AEEA47}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {B7E3E46E-7A84-4940-BE82-96596FE99285}
+	EndGlobalSection
+EndGlobal

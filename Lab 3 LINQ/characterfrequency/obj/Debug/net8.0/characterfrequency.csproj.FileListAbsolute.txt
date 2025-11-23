@@ -1,0 +1,14 @@
+E:\Net Centric Computing\Lab 3 LINQ\characterfrequency\bin\Debug\net8.0\characterfrequency.exe
+E:\Net Centric Computing\Lab 3 LINQ\characterfrequency\bin\Debug\net8.0\characterfrequency.deps.json
+E:\Net Centric Computing\Lab 3 LINQ\characterfrequency\bin\Debug\net8.0\characterfrequency.runtimeconfig.json
+E:\Net Centric Computing\Lab 3 LINQ\characterfrequency\bin\Debug\net8.0\characterfrequency.dll
+E:\Net Centric Computing\Lab 3 LINQ\characterfrequency\bin\Debug\net8.0\characterfrequency.pdb
+E:\Net Centric Computing\Lab 3 LINQ\characterfrequency\obj\Debug\net8.0\characterfrequency.GeneratedMSBuildEditorConfig.editorconfig
+E:\Net Centric Computing\Lab 3 LINQ\characterfrequency\obj\Debug\net8.0\characterfrequency.AssemblyInfoInputs.cache
+E:\Net Centric Computing\Lab 3 LINQ\characterfrequency\obj\Debug\net8.0\characterfrequency.AssemblyInfo.cs
+E:\Net Centric Computing\Lab 3 LINQ\characterfrequency\obj\Debug\net8.0\characterfrequency.csproj.CoreCompileInputs.cache
+E:\Net Centric Computing\Lab 3 LINQ\characterfrequency\obj\Debug\net8.0\characterfrequency.dll
+E:\Net Centric Computing\Lab 3 LINQ\characterfrequency\obj\Debug\net8.0\refint\characterfrequency.dll
+E:\Net Centric Computing\Lab 3 LINQ\characterfrequency\obj\Debug\net8.0\characterfrequency.pdb
+E:\Net Centric Computing\Lab 3 LINQ\characterfrequency\obj\Debug\net8.0\characterfrequency.genruntimeconfig.cache
+E:\Net Centric Computing\Lab 3 LINQ\characterfrequency\obj\Debug\net8.0\ref\characterfrequency.dll

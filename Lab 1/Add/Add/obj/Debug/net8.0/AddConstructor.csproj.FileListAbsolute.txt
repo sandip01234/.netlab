@@ -1,0 +1,28 @@
+E:\Net Centric Computing\Lab 1\Add\Add\bin\Debug\net8.0\AddConstructor.exe
+E:\Net Centric Computing\Lab 1\Add\Add\bin\Debug\net8.0\AddConstructor.deps.json
+E:\Net Centric Computing\Lab 1\Add\Add\bin\Debug\net8.0\AddConstructor.runtimeconfig.json
+E:\Net Centric Computing\Lab 1\Add\Add\bin\Debug\net8.0\AddConstructor.dll
+E:\Net Centric Computing\Lab 1\Add\Add\bin\Debug\net8.0\AddConstructor.pdb
+E:\Net Centric Computing\Lab 1\Add\Add\obj\Debug\net8.0\AddConstructor.GeneratedMSBuildEditorConfig.editorconfig
+E:\Net Centric Computing\Lab 1\Add\Add\obj\Debug\net8.0\AddConstructor.AssemblyInfoInputs.cache
+E:\Net Centric Computing\Lab 1\Add\Add\obj\Debug\net8.0\AddConstructor.AssemblyInfo.cs
+E:\Net Centric Computing\Lab 1\Add\Add\obj\Debug\net8.0\AddConstructor.csproj.CoreCompileInputs.cache
+E:\Net Centric Computing\Lab 1\Add\Add\obj\Debug\net8.0\AddConstructor.dll
+E:\Net Centric Computing\Lab 1\Add\Add\obj\Debug\net8.0\refint\AddConstructor.dll
+E:\Net Centric Computing\Lab 1\Add\Add\obj\Debug\net8.0\AddConstructor.pdb
+E:\Net Centric Computing\Lab 1\Add\Add\obj\Debug\net8.0\AddConstructor.genruntimeconfig.cache
+E:\Net Centric Computing\Lab 1\Add\Add\obj\Debug\net8.0\ref\AddConstructor.dll
+C:\Users\HP VICTUS\Downloads\Net Centric Computing\Net Centric Computing\Lab 1\Add\Add\bin\Debug\net8.0\AddConstructor.exe
+C:\Users\HP VICTUS\Downloads\Net Centric Computing\Net Centric Computing\Lab 1\Add\Add\bin\Debug\net8.0\AddConstructor.deps.json
+C:\Users\HP VICTUS\Downloads\Net Centric Computing\Net Centric Computing\Lab 1\Add\Add\bin\Debug\net8.0\AddConstructor.runtimeconfig.json
+C:\Users\HP VICTUS\Downloads\Net Centric Computing\Net Centric Computing\Lab 1\Add\Add\bin\Debug\net8.0\AddConstructor.dll
+C:\Users\HP VICTUS\Downloads\Net Centric Computing\Net Centric Computing\Lab 1\Add\Add\bin\Debug\net8.0\AddConstructor.pdb
+C:\Users\HP VICTUS\Downloads\Net Centric Computing\Net Centric Computing\Lab 1\Add\Add\obj\Debug\net8.0\AddConstructor.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\HP VICTUS\Downloads\Net Centric Computing\Net Centric Computing\Lab 1\Add\Add\obj\Debug\net8.0\AddConstructor.AssemblyInfoInputs.cache
+C:\Users\HP VICTUS\Downloads\Net Centric Computing\Net Centric Computing\Lab 1\Add\Add\obj\Debug\net8.0\AddConstructor.AssemblyInfo.cs
+C:\Users\HP VICTUS\Downloads\Net Centric Computing\Net Centric Computing\Lab 1\Add\Add\obj\Debug\net8.0\AddConstructor.csproj.CoreCompileInputs.cache
+C:\Users\HP VICTUS\Downloads\Net Centric Computing\Net Centric Computing\Lab 1\Add\Add\obj\Debug\net8.0\AddConstructor.dll
+C:\Users\HP VICTUS\Downloads\Net Centric Computing\Net Centric Computing\Lab 1\Add\Add\obj\Debug\net8.0\refint\AddConstructor.dll
+C:\Users\HP VICTUS\Downloads\Net Centric Computing\Net Centric Computing\Lab 1\Add\Add\obj\Debug\net8.0\AddConstructor.pdb
+C:\Users\HP VICTUS\Downloads\Net Centric Computing\Net Centric Computing\Lab 1\Add\Add\obj\Debug\net8.0\AddConstructor.genruntimeconfig.cache
+C:\Users\HP VICTUS\Downloads\Net Centric Computing\Net Centric Computing\Lab 1\Add\Add\obj\Debug\net8.0\ref\AddConstructor.dll

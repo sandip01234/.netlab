@@ -1,0 +1,14 @@
+E:\Net Centric Computing\Lab 3 LINQ\squarelinq\bin\Debug\net8.0\squarelinq.exe
+E:\Net Centric Computing\Lab 3 LINQ\squarelinq\bin\Debug\net8.0\squarelinq.deps.json
+E:\Net Centric Computing\Lab 3 LINQ\squarelinq\bin\Debug\net8.0\squarelinq.runtimeconfig.json
+E:\Net Centric Computing\Lab 3 LINQ\squarelinq\bin\Debug\net8.0\squarelinq.dll
+E:\Net Centric Computing\Lab 3 LINQ\squarelinq\bin\Debug\net8.0\squarelinq.pdb
+E:\Net Centric Computing\Lab 3 LINQ\squarelinq\obj\Debug\net8.0\squarelinq.GeneratedMSBuildEditorConfig.editorconfig
+E:\Net Centric Computing\Lab 3 LINQ\squarelinq\obj\Debug\net8.0\squarelinq.AssemblyInfoInputs.cache
+E:\Net Centric Computing\Lab 3 LINQ\squarelinq\obj\Debug\net8.0\squarelinq.AssemblyInfo.cs
+E:\Net Centric Computing\Lab 3 LINQ\squarelinq\obj\Debug\net8.0\squarelinq.csproj.CoreCompileInputs.cache
+E:\Net Centric Computing\Lab 3 LINQ\squarelinq\obj\Debug\net8.0\squarelinq.dll
+E:\Net Centric Computing\Lab 3 LINQ\squarelinq\obj\Debug\net8.0\refint\squarelinq.dll
+E:\Net Centric Computing\Lab 3 LINQ\squarelinq\obj\Debug\net8.0\squarelinq.pdb
+E:\Net Centric Computing\Lab 3 LINQ\squarelinq\obj\Debug\net8.0\squarelinq.genruntimeconfig.cache
+E:\Net Centric Computing\Lab 3 LINQ\squarelinq\obj\Debug\net8.0\ref\squarelinq.dll
